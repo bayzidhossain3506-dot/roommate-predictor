@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Match Result | RoomMate AI</title>
+
+    <link rel="stylesheet" href="css/result.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="result-container">
+
+    <!-- Heading -->
+
+    <h1>🤖 AI Compatibility Result</h1>
+
+    <p class="subtitle">
+        Your best roommate recommendation based on AI analysis.
+    </p>
+
+    <!-- Match Card -->
+
+    <div class="match-card">
+
+        <img
+            src="images/avatar1.png"
+            id="matchPhoto"
+            alt="Student">
+
+        <h2 id="matchName">
+            Alex Johnson
+        </h2>
+
+        <h3 id="matchScore">
+            93% Compatible
+        </h3>
+
+        <div class="progress">
+
+            <div class="progress-fill" id="scoreFill"></div>
+
+        </div>
+
+        <div class="reasons">
+
+            <h4>Why this match?</h4>
+
+            <ul id="reasonList">
+
+                <li>✅ Similar personality</li>
+
+                <li>✅ Same hostel</li>
+
+                <li>✅ Similar sleep schedule</li>
+
+                <li>✅ Similar study habits</li>
+
+            </ul>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="viewProfileBtn">
+                View Profile
+            </button>
+
+            <button id="chatBtn">
+                Chat
+            </button>
+
+        </div>
+
+<!-- Recommended Roommates -->
+
+<div class="recommended-section">
+
+    <h2>🏆 Top Recommended Roommates</h2>
+
+    <div id="recommendedList">
+
+    </div>
+
+</div>
+
+    </div>
+
+</div>
+
+<script src="js/result.js"></script>
+
+</body>
+
+</html>

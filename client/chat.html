@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chat | RoomMate AI</title>
+
+    <link rel="stylesheet" href="css/chat.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <!-- Header -->
+<div class="chat-header">
+
+    <div class="chat-user">
+
+        <img
+            id="chatPhoto"
+            src="images/avatar.png"
+            class="chat-avatar"
+        >
+
+        <div>
+
+            <h2 id="chatName">
+                Student Name
+            </h2>
+
+            <span id="onlineStatus">
+                🟢 Online
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+    </div>
+
+    <!-- Messages -->
+
+    <div class="chat-body" id="chatBody">
+
+        <div class="message received">
+
+            Hello 👋
+
+        </div>
+
+        <div class="message sent">
+
+            Hi! Nice to meet you.
+
+        </div>
+
+    </div>
+
+    <!-- Input -->
+
+<div class="chat-footer">
+
+    <button id="emojiBtn" class="emoji-btn">
+        😀
+    </button>
+
+    <button id="imageBtn" class="emoji-btn">
+        <i class="fas fa-image"></i>
+    </button>
+
+    <input
+        type="file"
+        id="imageInput"
+        accept="image/*"
+        hidden
+    >
+
+    <input
+        type="text"
+        id="messageInput"
+        placeholder="Type your message..."
+    >
+
+    <button id="sendBtn">
+        <i class="fas fa-paper-plane"></i>
+    </button>
+
+</div>
+
+<div class="emoji-picker" id="emojiPicker">
+
+    😀 😁 😂 🤣 😊 😍 😎 😘 😢 😭 😡 👍 👎 👏 ❤️ 💙 💚 💛 🎉 🔥 🤝 ☕ 📚 🏠
+
+</div>
+<div class="emoji-picker" id="emojiPicker">
+
+    😀 😁 😂 🤣 😊 😍 😎 😘 😢 😭 😡 👍 👎 👏 ❤️ 💙 💚 💛 🎉 🔥 🤝 ☕ 📚 🏠
+
+</div>
+
+</div>
+
+<script src="js/chat.js"></script>
+
+</body>
+
+</html>
